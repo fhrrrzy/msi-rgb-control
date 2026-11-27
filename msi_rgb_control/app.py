@@ -382,7 +382,7 @@ class MsiRgbWindow(Adw.ApplicationWindow):
 
         # Channel order & diagnostic tests
         ch_group = Adw.PreferencesGroup(
-            title="Channel Order & Diagnostics",
+            title="Channel Order &amp; Diagnostics",
             description="Test raw LED channels if Red, Green, and Blue appear swapped.",
         )
 

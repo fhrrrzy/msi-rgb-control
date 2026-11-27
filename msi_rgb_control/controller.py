@@ -18,7 +18,7 @@ CHANNEL_ORDERS = ["RGB", "GRB", "BGR", "RBG", "GBR", "BRG"]
 
 PRESETS = [
     ("Default", "default", "Factory SteelSeries dynamic wave"),
-    ("Aqua", "aqua", "Flowing ocean blue & teal tones"),
+    ("Aqua", "aqua", "Flowing ocean blue and teal tones"),
     ("Chakra", "chakra", "Warm energetic spectrum shift"),
     ("Disco", "disco", "Vibrant multi-color party strobe"),
     ("Drain", "drain", "Cascading color drain effect"),
