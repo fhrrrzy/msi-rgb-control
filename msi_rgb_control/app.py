@@ -256,8 +256,8 @@ class CalibrationDialog(Adw.PreferencesDialog):
 class MsiRgbWindow(Adw.ApplicationWindow):
     def __init__(self, app: Adw.Application):
         super().__init__(application=app, title="MSI Keyboard RGB")
-        self.set_default_size(980, 560)
-        self.set_size_request(820, 480)
+        self.set_default_size(980, 610)
+        self.set_size_request(820, 520)
 
         self.state = AppState.load()
         self._updating_ui = False

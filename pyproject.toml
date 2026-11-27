@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msi-rgb-control"
+version = "1.0.0"
+description = "Modern GTK4 + Libadwaita studio app for MSI SteelSeries per-key RGB keyboards on Linux"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Fhrrrzy" }
+]
+keywords = ["msi", "steelseries", "rgb", "keyboard", "linux", "gtk4", "libadwaita"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/fhrrrzy/msi-rgb-control"
+Repository = "https://github.com/fhrrrzy/msi-rgb-control"
+Issues = "https://github.com/fhrrrzy/msi-rgb-control/issues"
+
+[project.gui-scripts]
+keyboard-backlight-gui = "msi_rgb_control.app:main"
+
+[tool.setuptools.packages.find]
+include = ["msi_rgb_control*"]
